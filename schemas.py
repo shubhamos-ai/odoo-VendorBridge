@@ -178,3 +178,4 @@ class EmailResponse(BaseModel):
     sent_at: datetime
     class Config:
         from_attributes = True
+# Matrix activity pulse - 2026-12-09
