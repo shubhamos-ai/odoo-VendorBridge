@@ -168,3 +168,4 @@ class Email(Base):
     subject = Column(String, nullable=False)
     body = Column(Text, nullable=False)
     sent_at = Column(DateTime, default=datetime.datetime.utcnow)
+# Matrix activity pulse - 2026-12-18
